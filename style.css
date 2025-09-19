@@ -1,0 +1,49 @@
+.hii{
+    background: rgb(160, 237, 97);
+    padding: 25px 10px;
+    width: 50%;
+    border-radius: 50px;
+}
+.site{
+    background: rgb(216, 252, 51);
+    padding: 25px 10px;
+    width: 50%;
+    border-radius: 50px;
+}
+.time{
+    background: rgb(84, 238, 197);
+    padding: 25px 10px;
+    width: 50%;
+    border-radius: 50px;
+}
+.button{
+   color: rgb(0, 0, 0);
+    padding: 10px 15px;
+}
+.a{
+    color: rgb(255, 0, 0);
+    font-size: 25px;
+}
+.table{
+    text-align: center;
+    width: 50%;
+}
+.flipkart{
+    border-style: solid;
+    border-color: black;
+}
+.p{
+    font-size: 20px;
+}
+.img{
+    border-radius: 25px;
+}
+body{
+    background-color: rgb(220, 205, 205);
+}
+.head{
+    background: rgb(228, 160, 251);
+    padding: 25px 10px;
+    width: 50%;
+    border-radius: 50px;
+}
